@@ -1,0 +1,21 @@
+1. Cấu trúc DOM cơ bản của một trang web bao gồm các thẻ gì?
+- html
+-head
+-body
+2. Hãy mô tả cấu trúc html của 1 bảng (table)
+<html>
+  <head>
+    <link>
+    <style>
+    ...
+  <body>
+    <div>
+    <table>
+       <thead>
+          <tr>
+            <th>STT</th>
+            <th><Username</th>
+        </thead>
+       <tbody>
+          ....
+       </tbody>
